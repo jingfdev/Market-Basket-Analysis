@@ -11,7 +11,7 @@ This project implements **Market Basket Analysis** using the **Apriori Algorithm
 ```bash
 # If using git
 git clone https://github.com/jingfdev/Market-Basket-Analysis.git
-cd "Market Basket Analysis with Apriori Algorithm"
+cd "Market Basket Analysis with Apriori Algorithm."
 
 # Or manually download and extract the project files
 ```
@@ -40,8 +40,9 @@ pip install pandas mlxtend numpy<2.0
 
 # Or install individually:
 pip install pandas           # Data manipulation and analysis
-
----
+pip install mlxtend==0.22.0  # Machine learning extensions (Apriori, association rules)
+pip install numpy<2.0        # Numerical computing (compatible with mlxtend)
+```
 
 ## License
 
@@ -52,6 +53,5 @@ This project is provided for educational purposes. Feel free to modify and exten
 **Author**: ITE-G9 TAN JINGFONG  
 **Date**: January 2026  
 **Python Version**: 3.8+
-pip install mlxtend==0.22.0  # Machine learning extensions (Apriori, association rules)
 pip install numpy<2.0        # Numerical computing (compatible with mlxtend)
 ```
